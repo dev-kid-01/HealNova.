@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="hnGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="50%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="hnPulse" x1="8" y1="24" x2="40" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+    <filter id="hnShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#1E40AF" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- HealNova Modern Rounded Emblem -->
+  <rect x="4" y="4" width="40" height="40" rx="12" fill="url(#hnGrad)" filter="url(#hnShadow)"/>
+
+  <!-- Subtle Medical Cross Geometry -->
+  <rect x="21" y="11" width="6" height="26" rx="3" fill="#FFFFFF" fill-opacity="0.22"/>
+  <rect x="11" y="21" width="26" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.22"/>
+
+  <!-- HealNova Dynamic Vital Pulse / Heartbeat Line -->
+  <path d="M10 24H16.5L19.5 15L24 33L28.5 19L31.5 24H38" stroke="url(#hnPulse)" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Nova Stellar Spark -->
+  <circle cx="28.5" cy="19" r="1.6" fill="#FFFFFF"/>
+</svg>
